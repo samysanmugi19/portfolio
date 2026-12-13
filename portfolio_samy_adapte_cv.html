@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}[hidden]{display:none!important}</style></head><body>
+<title>Samy Sanmugi — AI Engineer & Data Scientist</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Portfolio personnel avec vidéo de présentation parlante, carte d'identité qui se retourne, tableau périodique des compétences, projets en accordéon, parcours et réussites.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ea;--paper:#fffefa;--ink:#1d2140;--muted:#6b6d80;--line:#dddbcd;--glow:#f1ebb8;--t1:#1d2140;--t2:#4a4b5e;--t3:#8b8175;--t4:#bdb0ab;--t5:#e7e2cf;
+--sans:"Inter Tight",system-ui,sans-serif;--serif:"Instrument Serif",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h2{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+em{font-family:var(--serif);font-weight:400;color:var(--muted);letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #7a78d6;outline-offset:2px}
+.wrap{max-width:1180px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+section{padding-block:90px;scroll-margin-top:60px}
+.eyebrow{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:10px 20px;font-weight:600;font-size:.88rem}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px))}
+.logo{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--paper);font-weight:800;font-size:.8rem;flex:none;overflow:hidden}
+.logo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.links{display:flex;overflow-x:auto;background:#fffefae0;backdrop-filter:blur(8px);border-radius:99px;padding:4px;min-width:0;scrollbar-width:none}
+.links a{padding:6px 14px;border-radius:99px;font-size:.8rem;white-space:nowrap}
+.links a.on{background:var(--ink);color:var(--paper)}
+
+.hero{position:relative;background:linear-gradient(160deg,var(--glow),var(--bg) 55%);margin-top:-64px;padding-top:64px;overflow:hidden}
+.giant{position:absolute;inset:80px 0 auto;text-align:center;font-weight:800;font-size:clamp(5rem,23vw,22rem);line-height:.9;letter-spacing:-.06em;color:#1d214012;white-space:nowrap;text-transform:uppercase;user-select:none}
+.stage{position:relative;height:clamp(380px,66vh,640px);display:flex;justify-content:center}
+.stage video{height:100%;max-width:100%;object-fit:contain;mix-blend-mode:multiply;
+ -webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.drop{position:relative;align-self:center;text-align:center;background:var(--paper);border:2px dashed var(--t4);border-radius:24px;padding:34px 24px;max-width:340px}
+.drop p{color:var(--muted);font-size:.9rem;margin-block:8px 16px}
+.sound{position:absolute;right:20px;top:10px;z-index:2}
+.heroText{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;padding-bottom:40px;position:relative}
+.heroText h1{font-size:clamp(2.6rem,7vw,5rem);line-height:.95;letter-spacing:-.04em;max-width:9ch}
+
+.about{display:grid;grid-template-columns:1.1fr 300px .8fr;gap:44px;align-items:start}
+.about>*{min-width:0}
+.about p.lead{color:var(--t2);margin-block:20px}
+.lanyard{width:14px;height:56px;background:var(--ink);margin:-90px auto 0;border-radius:0 0 4px 4px}
+.card{width:100%;max-width:300px;height:430px;margin:auto;perspective:1100px;border:0;background:none;padding:0;display:block;text-align:left}
+.inner{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
+.card[aria-pressed=true] .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--paper);border-radius:18px;box-shadow:0 20px 50px #1d214026;overflow:hidden;display:flex;flex-direction:column}
+.back{transform:rotateY(180deg);padding:26px}
+.band{background:var(--ink);color:var(--paper);padding:18px 20px;font-weight:600;letter-spacing:.18em;font-size:.75rem}
+.photo{width:130px;height:160px;margin:24px auto 14px;border-radius:16px;border:2px solid var(--ink);background:var(--t5);overflow:hidden;display:grid;place-items:center;font-size:2.4rem;font-weight:800}
+.photo canvas{width:100%;height:100%}
+.face .who{text-align:center;font-weight:800;text-transform:uppercase}
+.face small{display:block;text-align:center;color:var(--muted);font-weight:400;text-transform:none}
+.bar{margin:auto 20px 20px;height:34px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 9px,transparent 9px 11px)}
+.back ul{list-style:"✓  ";padding-left:18px;display:grid;gap:12px;font-size:.9rem}
+.sign{margin-top:auto;font:italic 2.2rem var(--serif)}
+dl{margin:0}
+dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:12px 0;font-size:.85rem}
+dt{color:var(--muted)}dd{margin:0;font-weight:600;text-align:right}
+
+.filters{margin-block:24px}
+.filters button{border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:7px 16px;font-size:.8rem}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.periodic{display:grid;grid-template-columns:1fr 230px;gap:30px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;align-content:start;min-width:0}
+.tile{aspect-ratio:1;border:1px solid #1d214018;border-radius:12px;padding:8px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s,opacity .25s}
+.tile:hover,.tile:focus-visible{transform:translateY(-5px) rotate(-3deg)}
+.tile i{font-style:normal;font-size:.6rem;opacity:.7}.tile b{font-size:1.4rem;line-height:1}.tile span{font-size:.56rem;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.f0{background:var(--t1);color:var(--paper)}.f1{background:var(--t2);color:var(--paper)}.f2{background:var(--t3);color:var(--paper)}.f3{background:var(--t4)}.f4{background:var(--t5)}.f5{background:var(--paper)}
+.tile.dim{opacity:.18}
+.detail{background:var(--paper);border-radius:20px;display:grid;place-content:center;text-align:center;padding:24px;min-height:220px}
+.detail b{font-size:4.5rem;line-height:1}
+
+.acc{display:flex;gap:12px;margin-top:36px;height:430px}
+.proj{flex:0 0 74px;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:22px;position:relative;overflow:hidden;transition:flex-grow .55s,flex-basis .55s;cursor:pointer}
+.proj.open{flex:1 1 0;cursor:default}
+.proj>button{position:absolute;inset:0;border:0;background:none;writing-mode:vertical-rl;transform:rotate(180deg);font-weight:600;width:100%}
+.proj.open>button{display:none}
+.pbody{display:none;grid-template-columns:1fr 1fr;gap:28px;padding:30px;height:100%;overflow:auto}
+.proj.open .pbody{display:grid;animation:in .6s}
+@keyframes in{from{opacity:0;transform:translateX(20px)}}
+.pbody h3{font-size:1.8rem;line-height:1.1;margin-block:10px}
+.pbody p{color:var(--t2);font-size:.92rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-block:18px}
+.tags span{background:var(--t5);border-radius:99px;padding:4px 11px;font-size:.74rem}
+.mock{background:var(--glow);border-radius:16px;display:grid;place-items:center;overflow:hidden;min-height:150px}
+.mock div{width:62%;background:var(--paper);border-radius:10px;padding:18px;box-shadow:0 14px 30px #1d214022;rotate:-4deg}
+.mock i{display:block;height:8px;border-radius:9px;background:var(--line);margin-block:10px}
+
+.certs{display:grid;grid-template-columns:1fr 1.5fr;gap:40px}
+.certs ol{list-style:none;margin:0;padding:0}
+.certs li{display:flex;justify-content:space-between;gap:14px;padding:18px 16px;border-bottom:1px solid var(--line);transition:background .25s,color .25s,padding .25s}
+.certs li:hover{background:var(--ink);color:var(--paper);padding-left:30px}
+.time{--timeline-line:var(--ink);position:relative;margin-top:48px;display:grid;gap:34px;padding:0}
+.time::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--timeline-line);transform:translateX(-50%)}
+.time article{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;align-items:start;min-width:0}
+.time article::before{content:"";position:absolute;left:50%;top:12px;width:13px;height:13px;border:3px solid var(--bg);border-radius:50%;background:var(--ink);transform:translateX(-50%);z-index:1}
+.time article:nth-child(odd) .year,.time article:nth-child(odd) .box{grid-column:1;text-align:right}
+.time article:nth-child(even) .year,.time article:nth-child(even) .box{grid-column:2;text-align:left}
+.time .year{grid-row:1;margin-bottom:9px;font-size:clamp(.85rem,1.35vw,1.12rem);font-weight:800;line-height:1.2;white-space:nowrap;letter-spacing:-.02em}
+.time .box{grid-row:2;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 28px #1d21400a}
+.time .box h3{font-size:1.12rem;line-height:1.25;margin-bottom:8px}
+.time .box p{color:var(--muted);font-size:.9rem}
+.time .box ul{margin:10px 0 0;padding-left:18px;color:var(--t2);font-size:.88rem}
+.time article:nth-child(odd) .box ul{padding-left:0;padding-right:18px;list-style-position:inside}
+/* Dernière étape : invitation à rejoindre l'équipe */
+.time .timeline-cta .cta-box{
+  min-height:132px;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  background:rgba(255,254,250,.24);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border:1px solid rgba(29,33,64,.28);
+  box-shadow:0 12px 35px rgba(29,33,64,.08);
+  transition:transform .25s ease,border-color .25s ease,background .25s ease;
+}
+.time .timeline-cta .cta-box h3{
+  font-family:var(--serif);
+  font-size:clamp(1.6rem,3vw,2.4rem);
+  font-weight:400;
+  line-height:1.1;
+  margin:0;
+}
+.time .timeline-cta .year{letter-spacing:.08em}
+.time .timeline-cta .cta-box:hover{
+  transform:translateY(-4px);
+  border-color:rgba(29,33,64,.5);
+  background:rgba(255,254,250,.4);
+}
+.scroller{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:36px 16px}
+.stat{flex:0 0 min(320px,82%);scroll-snap-align:start;background:var(--paper);border-radius:22px;padding:24px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+.stat b{font-size:4rem;line-height:1;align-self:flex-end}
+footer{background:var(--ink);color:var(--paper);padding-block:80px}
+footer h2 em{color:var(--t4)}
+footer .btn{color:var(--ink)}
+footer p{margin-block:20px;user-select:all}
+.contact-details{display:grid;gap:12px;margin-top:24px}
+.contact-details p{margin:0;font-size:1.02rem}
+.contact-details a{color:var(--paper);text-decoration:underline;text-underline-offset:4px}
+.contact-details a:hover{opacity:.78}
+#copy{margin-top:22px}
+
+@media(max-width:900px){
+ .about,.periodic,.certs{grid-template-columns:1fr}
+ .lanyard{margin-top:0}
+ .acc{flex-direction:column;height:auto}
+ .proj{flex:none;min-height:60px}.proj.open{flex:none}
+ .proj>button{writing-mode:horizontal-tb;transform:none}
+ .pbody{grid-template-columns:1fr;padding:22px;height:auto}
+ .logo{display:none}
+}
+@media(max-width:700px){
+ .time{padding-left:25px;gap:26px}
+ .time::before{left:6px;transform:none}
+ .time article{grid-template-columns:minmax(0,1fr);gap:7px}
+ .time article::before{left:-19px;transform:none;top:5px}
+ .time article:nth-child(odd) .year,.time article:nth-child(even) .year,.time article:nth-child(odd) .box,.time article:nth-child(even) .box{grid-column:1;text-align:left}
+ .time .year{grid-row:1;font-size:clamp(.78rem,3.2vw,1rem)}
+ .time .box{grid-row:2;padding:18px}
+ .time article:nth-child(odd) .box ul{padding-left:18px;padding-right:0;list-style:disc}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+
+<nav><a class="logo" href="#top" id="logo"></a><div class="links" id="links">
+<a href="#about">À propos</a><a href="#skills">Compétences</a><a href="#work">Projets</a><a href="#certs">Certifications</a><a href="#path">Parcours</a><a href="#wins">Réussites</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero" id="top">
+ <div class="giant" data-t="prenom" aria-hidden="true"></div>
+ <div class="stage" id="stage">
+  <video id="vid" src="sanmugi video ia pour le site.mp4" autoplay loop playsinline preload="auto"></video>
+  <div class="drop" id="drop" hidden><h3>Ta vidéo ira ici</h3><p>Choisis ton fichier pour l'essayer. Il reste sur ton appareil et disparaît au rechargement.</p><label class="btn dark">Choisir ma vidéo<input type="file" id="file" accept="video/*" hidden></label></div>
+  <button class="btn dark sound" id="sound" hidden>Activer le son</button>
+ </div>
+ <div class="wrap heroText">
+  <div><div class="eyebrow" data-t="nom"></div><h1><span data-t="metier"></span>.</h1><p data-t="accroche" style="color:var(--muted);margin-top:14px"></p></div>
+  <div class="row"><a class="btn dark" href="#work">Voir mes projets →</a><a class="btn" href="#contact">Me contacter</a></div>
+ </div>
+</header>
+
+<main class="wrap">
+<section id="about" class="about">
+ <div><div class="eyebrow">À propos</div><h2>Salut, moi c'est <em data-t="prenom"></em>.</h2><p class="lead" data-t="bio"></p><div class="row" id="social"></div></div>
+ <div><div class="lanyard"></div>
+  <button class="card" id="card" aria-pressed="false" aria-label="Retourner la carte">
+   <span class="inner">
+    <span class="face"><span class="band">CARTE D'IDENTITÉ PRO</span><span class="photo" id="photo"></span><span class="who"><span data-t="nom"></span><small data-t="metier"></small></span><span class="bar"></span></span>
+    <span class="face back"><h3>Ce que je suis</h3><ul id="traits"></ul><span class="sign" data-t="prenom"></span></span>
+   </span></button>
+  <p style="text-align:center;color:var(--muted);font-size:.8rem;margin-top:12px">Clique sur la carte pour la retourner</p>
+ </div>
+ <div><div class="eyebrow">En bref</div><dl id="facts"></dl><p style="margin-top:22px;font-size:1.3rem"><em data-t="citation"></em></p></div>
+</section>
+
+<section id="skills"><div class="eyebrow">Compétences</div><h2>Le tableau périodique <em>de mes talents.</em></h2>
+ <div class="row filters" id="filters"></div>
+ <div class="periodic"><div class="tiles" id="tiles"></div><div class="detail" id="detail" aria-live="polite"><em>Survole une case<br>pour voir le détail.</em></div></div>
+</section>
+
+<section id="work"><div class="eyebrow">Projets choisis</div><h2>Ce que j'ai <em>construit.</em></h2><div class="acc" id="acc"></div></section>
+
+<section id="certs" class="certs"><div><div class="eyebrow">Enseignements clés</div><h2>Des bases <em>solides.</em></h2></div><ol id="certList"></ol></section>
+
+<section id="path"><div class="eyebrow">Parcours</div><h2>Études & <em>expériences.</em></h2><div class="time" id="time"></div></section>
+
+<section id="wins"><div class="eyebrow">Réussites</div><h2>Mes <em>fiertés.</em></h2><div class="scroller" id="stats"></div></section>
+</main>
+
+<footer id="contact"><div class="wrap"><h2>On travaille <em>ensemble ?</em></h2><div class="contact-details"><p>✉️ <a href="mailto:samysanmugi19@gmail.com">samysanmugi19@gmail.com</a></p><p>📞 <a href="tel:+33784785203">07 84 78 52 03</a></p></div><button class="btn" id="copy" type="button">Copier l'e-mail</button></div></footer>
+
+<script>
+// ====== CONTENU PERSONNALISÉ POUR SAMY SANMUGI ======\n// La vidéo du héros reste chargée depuis video.mp4, comme dans le site d’origine.\n// Ajoute ton adresse e-mail et tes liens CV / LinkedIn / GitHub dans ce bloc avant publication.
+const MOI={
+  prenom:"Sanmugi", nom:"Samy Sanmugi", metier:"AI Engineer & Data Scientist",
+  accroche:"Data Science, Intelligence Artificielle & solutions data",
+  bio:"Ingénieure diplômée en Data & Intelligence Artificielle à l’ECE Paris, je conçois des solutions qui donnent du sens aux données. Mon expérience chez EDF m’a permis de travailler sur la qualité, la traçabilité et l’automatisation des données, tandis que mes projets en IA m’ont amenée à développer des applications autour du RAG, des LLM et du machine learning.",
+  citation:"« Donner du sens aux données pour construire demain. »",
+  email:"samysanmugi19@gmail.com",
+  liens:[],
+  traits:[
+    "Ingénieure diplômée en Data & Intelligence Artificielle",
+    "Expérience Data Analyst & Product Owner chez EDF",
+    "Développement de pipelines ETL Python et PostgreSQL",
+    "Projets en RAG, LLM, NLP et machine learning",
+    "Curieuse, rigoureuse et orientée résolution de problèmes"
+  ],
+  infos:[
+    ["Localisation","Villepinte · Île-de-France"],
+    ["Formation","ECE Paris · Bac+5"],
+    ["Spécialité","Data & Intelligence Artificielle"],
+    ["Langues","Français, anglais, tamoul"]
+  ],
+  familles:["Langages & Data","Machine Learning","IA générative & NLP","Data Engineering","Cloud & Déploiement","Visualisation & outils"],
+  talents:[
+    ["Py","Python",0],["Sq","SQL",0],["Pd","Pandas",0],["Np","NumPy",0],["Pg","PostgreSQL",0],["Pl","PL/pgSQL",0],
+    ["Sk","Scikit-learn",1],["Pt","PyTorch",1],["Tf","TensorFlow",1],["Ml","Machine Learning",1],
+    ["Rg","RAG",2],["Ll","LLM",2],["Nl","NLP",2],["Tr","Transformers",2],["Fa","FAISS",2],["Oc","OCR",2],
+    ["Et","ETL",3],["Sp","PySpark",3],["Hd","Hadoop",3],["Nd","Neo4j",3],["Ap","FastAPI",3],
+    ["Az","Azure",4],["Do","Docker",4],["Gi","Git",4],
+    ["Pb","Power BI",5],["Pa","Power Automate",5],["Ex","Excel",5]
+  ],
+  projets:[
+    ["ATRacktion — Automatisation & suivi des données","Data Engineering","Chez EDF, contribution à une chaîne de traitement de fichiers internes vers PostgreSQL : contrôles, transformations, gestion des erreurs et traçabilité. Développement de traitements Python et de mécanismes SQL, avec restitution des données dans des tableaux de bord Power BI.",["Python","Pandas","PostgreSQL","PL/pgSQL","Power BI","Power Automate"]],
+    ["Chatbot RH intelligent — EQUANS","IA générative","Conception d’un chatbot RH basé sur une architecture RAG. Ingestion et traitement documentaire, recherche sémantique, filtrage par entité et génération de réponses sourcées afin de limiter les réponses hors périmètre.",["Python","FastAPI","FAISS","LLM","Embeddings","Angular"]],
+    ["Analyse multimodale des sentiments","Deep Learning","Développement d’un modèle d’analyse des sentiments combinant plusieurs modalités, avec réseaux LSTM et mécanisme de cross-attention pour exploiter les informations complémentaires.",["Python","PyTorch","LSTM","Cross-attention"]],
+    ["Prévision de la consommation électrique","Data Science","Projet de prévision de séries temporelles appliqué à la consommation électrique, de la préparation des données à l’évaluation des modèles.",["Python","Pandas","Machine Learning","Forecasting"]]
+  ],
+  certifs:[
+    ["Bases de données avancées · 30 h","ECE Paris"],
+    ["Machine Learning · 30 h","ECE Paris"],
+    ["Big Data · 28 h","ECE Paris"],
+    ["Cloud Computing · 24 h","ECE Paris"],
+    ["Sécurité · 20 h","ECE Paris"]
+  ],
+  parcours:[
+    {periode:"2018 – 2021",titre:"Baccalauréat général — Mention Très Bien",lieu:"Lycée Jean Rostand · Villepinte",details:["Spécialités Mathématiques et Physique."]},
+    {periode:"2021 – 2023",titre:"Classes préparatoires aux grandes écoles — MP",lieu:"Lycée Charlemagne · Paris",details:["Formation intensive en mathématiques et physique en filière MP."]},
+    {periode:"2023 – 2026",titre:"Cycle ingénieur — Data & Intelligence Artificielle",lieu:"ECE Paris · Diplôme d’ingénieure 2026",details:["Formation spécialisée en Data Science, Machine Learning, Deep Learning, Big Data, bases de données et Cloud Computing.","Projet de fin d’études avec EQUANS : conception d’un chatbot RH reposant sur une architecture RAG et des LLM.","Projets académiques en analyse multimodale des sentiments, prédiction et traitement de données."]},
+    {periode:"AVR. 2024 – AOÛ. 2024",titre:"Stagiaire — Data / automatisation",lieu:"THALES · Vélizy-Villacoublay",details:["Expérience en environnement industriel et contribution à des sujets de traitement et de structuration de données.","Découverte des processus et outils métiers dans un contexte grand groupe."]},
+    {periode:"OCT. 2024 – AOÛ. 2026",titre:"Data Analyst / Product Owner — Alternance",lieu:"EDF · Division Combustible Nucléaire (DCN), Pôle Aval du Cycle Durable",details:["Développement et évolution de tableaux de bord Power BI pour le suivi des indicateurs métier.","Développement de traitements ETL en Python pour intégrer, contrôler et fiabiliser les données issues de fichiers internes.","Structuration et gestion des données dans PostgreSQL ; création de mécanismes d’audit et de traçabilité avec PL/pgSQL.","Automatisation de processus et de mises à jour avec Power Automate, SharePoint et TypeScript."]},
+    {periode:"LA SUITE ?",type:"cta",titre:"C'est votre équipe ?"},
+  ],
+  stats:[
+    ["Bac+5","Formation d’ingénieure","Data & Intelligence Artificielle · ECE Paris"],
+    ["2","Expériences en environnement entreprise","EDF et projet de fin d’études EQUANS"],
+    ["3","Langues","Français, anglais et tamoul"],
+    ["IA","Domaines explorés","RAG, LLM, NLP et machine learning"]
+  ]
+}
+// ====================================================
+const $=id=>document.getElementById(id);
+const el=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e};
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=MOI[e.dataset.t]);
+const initials=MOI.nom.split(" ").map(w=>w[0]).join("").slice(0,2);
+$("logo").innerHTML='<img src="bitmoji.png" alt="Bitmoji de Samy">';$("photo").textContent=initials;
+MOI.liens.forEach(([t,u],i)=>{const a=el("a",i?"btn":"btn dark",t+" ↗");a.href=u;if(u!=="#"){a.target="_blank";a.rel="noopener"}$("social").append(a)});
+MOI.traits.forEach(t=>$("traits").append(el("li","",t)));
+MOI.infos.forEach(([k,v])=>$("facts").append(el("div","",`<dt>${k}</dt><dd>${v}</dd>`)));
+$("card").onclick=e=>{const c=e.currentTarget;c.setAttribute("aria-pressed",c.getAttribute("aria-pressed")!=="true")};
+
+let active=null;
+MOI.talents.forEach(([s,n,f],i)=>{const b=el("button","tile f"+f,`<i>${i+1}</i><b>${s}</b><span>${n}</span>`);b.dataset.f=f;
+ b.onmouseenter=b.onfocus=b.onclick=()=>$("detail").innerHTML=`<div><b>${s}</b><h3>${n}</h3><em>${MOI.familles[f]}</em></div>`;$("tiles").append(b)});
+MOI.familles.forEach((n,f)=>{const b=el("button","",n);b.setAttribute("aria-pressed","false");
+ b.onclick=()=>{active=active===f?null:f;[...$("filters").children].forEach((x,i)=>x.setAttribute("aria-pressed",i===active));
+ document.querySelectorAll(".tile").forEach(t=>t.classList.toggle("dim",active!==null&&+t.dataset.f!==active))};$("filters").append(b)});
+
+MOI.projets.forEach(([t,c,d,tags],i)=>{const p=el("article","proj"+(i?"":" open"),`<button>${t}</button><div class="pbody"><div><div class="eyebrow">0${i+1} · ${c}</div><h3>${t}</h3><p>${d}</p><div class="tags">${tags.map(x=>`<span>${x}</span>`).join("")}</div></div><div class="mock"><div><b>${c}</b><i></i><i style="width:80%"></i><i style="width:55%"></i></div></div></div>`);
+ p.onclick=()=>{document.querySelectorAll(".proj").forEach(x=>x.classList.toggle("open",x===p))};$("acc").append(p)});
+MOI.certifs.forEach(([t,o])=>$("certList").append(el("li","",`<b>${t}</b><span>${o}</span>`)));
+MOI.parcours.forEach(({periode,titre,lieu,details,type})=>{
+  if(type==="cta"){
+    const article=el("article","timeline-cta",`<div class="year">${periode}</div><div class="box cta-box"><h3>${titre}</h3></div>`);
+    $("time").append(article);
+    return;
+  }
+  const liste=(details||[]).map(x=>`<li>${x}</li>`).join("");
+  $("time").append(el("article","",`<div class="year">${periode}</div><div class="box"><h3>${titre}</h3><p><strong>${lieu||""}</strong></p><ul>${liste}</ul></div>`));
+});
+MOI.stats.forEach(([n,t,d])=>$("stats").append(el("div","stat",`<div><h3>${t}</h3><small>${d}</small></div><b>${n}</b>`)));
+
+if(MOI.email.includes("@")){
+  $("copy").hidden=false;
+  $("copy").onclick=e=>{const b=e.currentTarget;navigator.clipboard.writeText(MOI.email).then(()=>b.textContent="E-mail copié").catch(()=>b.textContent="Sélectionne l'adresse ci-dessus")};
+}
+
+const v=$("vid");
+const noVideo=()=>{v.hidden=true;$("sound").hidden=true;$("drop").hidden=false};
+v.onerror=noVideo;
+v.onloadeddata=async()=>{
+  v.hidden=false;
+  $("drop").hidden=true;
+  $("sound").hidden=false;
+  v.muted=false;
+  $("sound").textContent="Activer le son";
+  try{
+    // Le navigateur autorise parfois la lecture automatique avec le son.
+    await v.play();
+  }catch(err){
+    // Si l'autoplay sonore est bloqué, on lance la vidéo en muet.
+    // Le visiteur pourra activer le son avec le bouton.
+    v.muted=true;
+    $("sound").textContent="Activer le son";
+    try{await v.play()}catch(e){}
+  }
+};
+// photo de la carte : le visage, pris dans le haut de la vidéo
+v.onseeked=v.onplaying=()=>{if(!v.videoWidth)return;const c=document.createElement("canvas");c.width=260;c.height=320;
+ const h=v.videoHeight*.38,w=h*260/320;c.getContext("2d").drawImage(v,(v.videoWidth-w)/2,v.videoHeight*.04,w,h,0,0,260,320);$("photo").replaceChildren(c);v.onplaying=v.onseeked=null};
+$("file").onchange=e=>{const f=e.target.files[0];if(f){v.src=URL.createObjectURL(f)}};
+if(v.error||v.networkState===3)noVideo();
+$("sound").onclick=()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.loop=false;v.play()}else v.loop=true;$("sound").textContent=v.muted?"Activer le son":"Couper le son"};
+v.onended=()=>{v.muted=true;v.loop=true;$("sound").textContent="Réécouter";v.play()};
+
+const nav=[...$("links").children];
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)nav.forEach(a=>a.classList.toggle("on",a.hash==="#"+x.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("section,footer").forEach(s=>io.observe(s));
+</script>
+</body></html>
